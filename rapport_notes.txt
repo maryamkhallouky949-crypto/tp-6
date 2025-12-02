@@ -1,0 +1,16 @@
+=== Rapport des notes ===
+Nombre d'étudiants : 8
+Notes originales : [14, 20, 8, 10, 18, 19, 11, 2]
+Notes après bonus : [15, 20, 9, 11, 19, 20, 12, 3]
+Moyenne initiale : 12.75
+Moyenne après bonus : 13.62
+Notes ≥ 12 : [14, 20, 18, 19] (soit 4 étudiants)
+Détails par étudiant :
+  Étudiant 01 — note 14.00 → bonus 15.00
+  Étudiant 02 — note 20.00 → bonus 20.00
+  Étudiant 03 — note  8.00 → bonus  9.00
+  Étudiant 04 — note 10.00 → bonus 11.00
+  Étudiant 05 — note 18.00 → bonus 19.00
+  Étudiant 06 — note 19.00 → bonus 20.00
+  Étudiant 07 — note 11.00 → bonus 12.00
+  Étudiant 08 — note  2.00 → bonus  3.00
